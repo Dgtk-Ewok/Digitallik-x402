@@ -4,6 +4,13 @@
 
 Explore Bitcoin loan scenarios, order book costs and agent budgets before connecting a wallet. These examples request a quote or list tools. **They cannot sign, pay or execute trades.** No third-party packages are required.
 
+## Plan a workflow before connecting a wallet
+
+- [x402 agent cost calculator](https://digitallik.pages.dev/x402-cost-calculator) — enter call counts, two prices and a reserve to estimate complete runs.
+- [Bitcoin batching fee calculator](https://digitallik.pages.dev/bitcoin-batching-fees) — compare the size and fee of separate payments with one batch.
+
+Both examples run locally in the browser. The values are illustrative. No signing is involved.
+
 ## Try a free request
 
 Download this repository and run one command from its root.
