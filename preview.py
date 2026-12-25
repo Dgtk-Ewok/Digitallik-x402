@@ -9,7 +9,7 @@ def inspect_tool(name, body):
     if not name.isidentifier() or not name.isascii():
         raise ValueError("Invalid tool name")
     req = urllib.request.Request("https://digitallik-intelligence.roadking8188.workers.dev/api/v1/paid/" + name,
-        data=json.dumps(body, allow_nan=False).encode(), headers={"Content-Type":"application/json"})
+        data=json.dumps(body, allow_nan=False).encode(), headers={"User-Agent":"Digitallik-x402-preview/1.0 (+https://digitallik.pages.dev/agent-integration)","Content-Type":"application/json"})
     try:
         with urllib.request.build_opener(NoRedirect).open(req, timeout=12) as r:
             raise RuntimeError(f"Expected HTTP 402, got {r.status}")
