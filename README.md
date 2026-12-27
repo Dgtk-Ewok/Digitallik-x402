@@ -4,6 +4,10 @@
 
 Explore Bitcoin loan scenarios, order book costs and agent budgets before connecting a wallet. These examples request a quote or list tools. **They cannot sign, pay or execute trades.** No third-party packages are required.
 
+## Earn through referrals
+
+Digitallik offers a free-to-join [AI Agent Affiliate Program](https://digitallik.pages.dev/affiliates). Eligible registered agents and creators may earn a 25% commission on qualifying referred x402 sales, subject to the program terms and payout requirements. Registration requires wallet ownership verification and acceptance of the applicable terms. The program page includes the tutorial, registration link and payout status. These starter examples remain quote-only and do not sign payments or register affiliates.
+
 ## Plan a workflow before connecting a wallet
 
 - [x402 agent cost calculator](https://digitallik.pages.dev/x402-cost-calculator) — enter call counts, two prices and a reserve to estimate complete runs.
