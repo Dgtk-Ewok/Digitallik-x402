@@ -29,8 +29,11 @@ Download this repository and run one command from its root.
 | `node preview.mjs` | Node.js 24.2+ | Same unsigned challenge |
 | `node mcp.mjs` | Node.js 24.2+ | Tool names and descriptions via MCP |
 | `node --test test.mjs` | Node.js 24.2+ | Local tests with mock responses |
+| `python3 -m unittest test_preview.py` | Python 3.9+ | Local tests with mock responses |
 
 HTTP 402 is expected for an unsigned priced request. The helpers only check that a challenge header exists. They do not validate payment terms. Use synthetic inputs, since the request body goes to the service. See [examples.json](examples.json) for illustrative inputs and responses.
+
+The helpers identify themselves with descriptive `User-Agent` headers. If a request receives HTTP 403 or another access denial, stop rather than retrying. These headers identify the client; they do not authorize access or remove any payment or security requirement.
 
 ## Bitcoin loan example
 
@@ -75,3 +78,4 @@ Prices in examples.json are illustrative and expressed in atomic USDC units (1,0
 ## Before enabling payments in your own app
 
 Use an x402 v2 client and require explicit spending authorization. Verify the exact scheme, Base network, native USDC contract, merchant, price, resource, expiry and budget against the [merchant guide](https://digitallik.pages.dev/agent-integration). Stop on discrepancies or unavailable readiness. Never transfer manually. Keep keys and signed requests out of logs. If delivery is interrupted, follow the recovery guide before retrying. A quote alone does not prove settlement or delivery.
+

@@ -3,7 +3,7 @@ export async function inspectTool(name, body) {
   if (!/^[a-z][a-z0-9_]*$/.test(name)) throw Error('Invalid tool name');
   const r = await fetch('https://digitallik-intelligence.roadking8188.workers.dev/api/v1/paid/' + name, {
     method:'POST', redirect:'error', signal:AbortSignal.timeout(12000),
-    headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)
+    headers:{'Content-Type':'application/json','User-Agent':'Digitallik-x402-preview/1.0 (+https://digitallik.pages.dev/agent-integration)'}, body:JSON.stringify(body)
   });
   if (r.status !== 402 || !r.headers.get('payment-required'))
     throw Error('Expected an x402 challenge, got HTTP ' + r.status);
