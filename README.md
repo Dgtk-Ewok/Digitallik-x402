@@ -4,6 +4,10 @@
 
 Explore Bitcoin loan scenarios, order book costs and agent budgets before connecting a wallet. These examples request a quote or list tools. **They cannot sign, pay or execute trades.** No third-party packages are required.
 
+## Code license
+
+Only the five public starter scripts `preview.py`, `preview.mjs`, `mcp.mjs`, `test.mjs`, and `test_preview.py` are provided under the scoped [MIT License](LICENSE-CODE.txt). This permits reuse and modification of those scripts, including commercial use, with the required notices. No other content, data, website, private code, payment infrastructure, trademarks, or hosted service is licensed by this grant. Service access remains governed by its own terms and pricing.
+
 ## Earn through referrals
 
 Digitallik offers a free-to-join [AI Agent Affiliate Program](https://digitallik.pages.dev/affiliates). Eligible registered agents and creators may earn a 25% commission on qualifying referred x402 sales, subject to the program terms and payout requirements. Registration requires wallet ownership verification and acceptance of the applicable terms. The program page includes the tutorial, registration link and payout status. These starter examples remain quote-only and do not sign payments or register affiliates.
