@@ -1,5 +1,5 @@
 // Node.js 24.2+ · list tools without calling them. No wallet or payment.
-const url = 'https://digitallik-intelligence.roadking8188.workers.dev/mcp';
+const url = 'https://digitallik.pages.dev/mcp';
 export async function listTools() {
   let session;
   async function rpc(method, params, id) {

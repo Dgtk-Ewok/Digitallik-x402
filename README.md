@@ -47,7 +47,7 @@ print(inspect_tool("btc_loan_buffer", {"collateral_btc":0.25,"debt_usd":10000,"l
 ## Discovery
 
 - [Live catalog](https://digitallik-intelligence.roadking8188.workers.dev/api/v1/catalog) and [x402 discovery](https://digitallik-intelligence.roadking8188.workers.dev/.well-known/x402)
-- MCP JSON-RPC endpoint `https://digitallik-intelligence.roadking8188.workers.dev/mcp`. See [mcp.mjs](mcp.mjs) for initialization and discovery.
+- MCP JSON-RPC endpoint `https://digitallik.pages.dev/mcp`. See [mcp.mjs](mcp.mjs) for initialization and discovery.
 - To locate these tools in Coinbase Bazaar, search the full catalog for `digitallik-intelligence.roadking8188.workers.dev`. Curated results may differ.
 
 ## Tools

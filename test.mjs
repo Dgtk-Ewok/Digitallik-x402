@@ -30,7 +30,7 @@ test('reject missing challenges and redirects',async t=>{
 test('MCP discovery identifies itself, preserves session and never calls tools',async t=>{
   const methods=[];
   t.mock.method(globalThis,'fetch',async (url,opts)=>{
-    assert.equal(url,'https://digitallik-intelligence.roadking8188.workers.dev/mcp');
+    assert.equal(url,'https://digitallik.pages.dev/mcp');
     assert.equal(opts.method,'POST');
     assert.equal(opts.redirect,'error');
     const body=JSON.parse(opts.body);
